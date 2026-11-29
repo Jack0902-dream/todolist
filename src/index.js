@@ -1,3 +1,3 @@
-// import { greeting } from "./greeting.js";
-
-// console.log(greeting);
+import "./style.css";
+import "./sidebar.js";
+import "./sidebar.css";

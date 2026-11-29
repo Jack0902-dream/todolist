@@ -1,0 +1,10 @@
+#title{
+    width: 80vw;
+    height: 30vh;
+    display: flex;
+}
+
+#title > div{
+    font-size: 75px;
+
+}
